@@ -6,11 +6,11 @@
 
 2. Después necesitar copiar la dirección del directorio en donde instalamos el JDK(hasta la carpeta bin)
 >![](https://github.com/programmingII/helloworld-UlisesRH/blob/master/FOTOS/Captura2.PNG)
-> * Necesitamos agregar la variable de entorno paté a la pc(si es que no se tiene), esto desde:
+> * Necesitamos agregar la variable de entorno path a la pc(si es que no se tiene), esto desde:
 > Equipo -> Clic derecho -> Propiedades -> Configuración Avanzada del Sistema -> [Pestaña] Opciones Avanzadas -> Variables de Entorno -> Nuevo
 >  ![](https://github.com/programmingII/helloworld-UlisesRH/blob/master/FOTOS/Captura3.PNG)
->* En el nombre ponemos path y valor ponemos la dirección que acabamos de copiar, si ya existe debemos de verificar que la dirección este idéntica a la que copiamos.
->* En mi caso funciono desde este paso, pero si no otra cosa que encontré en muchos foros era el ir a la ventana de abajo, y editar la variable path.
+>* En el nombre ponemos path y valor ponemos la dirección que acabamos de copiar, si ya existe(que por lo general ya existe) debemos de presionar editar y agregar la dirección del directorio que copiamos.
+>* En mi caso funciono desde este paso, pero si no otra cosa que encontré en muchos foros era el ir a la ventana de abajo, y editar la variable path e igualmente presionamos editar y copiamos la dirección del directorio.
 > 
 > >![](https://github.com/programmingII/helloworld-UlisesRH/blob/master/FOTOS/Captura4.PNG)
 > >
